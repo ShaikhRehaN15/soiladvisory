@@ -1,0 +1,63 @@
+{
+  "common": {
+    "name": "Name",
+    "phone": "Phone",
+    "location": "Location",
+    "district": "District",
+    "village": "Village",
+    "landSize": "Land Size (acres)",
+    "soilType": "Soil Type",
+    "mainCrop": "Main Crop",
+    "submit": "Submit",
+    "next": "Next",
+    "skip": "Skip",
+    "home": "Home",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "signup": {
+    "title": "Welcome to Smart Soil Advisory",
+    "subtitle": "Let's set up your farm profile",
+    "askName": "What is your name?",
+    "askPhone": "What is your phone number?",
+    "askLocation": "What is your location? Please tell me your district and village.",
+    "askLandSize": "What is the size of your land in acres?",
+    "askSoilType": "What type of soil do you have?",
+    "askMainCrop": "What is your main crop?",
+    "speakNow": "Speak Now",
+    "listening": "Listening...",
+    "processing": "Processing...",
+    "pleaseSpeak": "Please speak your answer"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "farmSummary": "Your Farm Summary",
+    "recommendedForYou": "Recommended for You",
+    "featuredProducts": "Featured Products",
+    "viewAll": "View All",
+    "loading": "Loading dashboard...",
+    "errorTitle": "Error Loading Dashboard",
+    "errorSubtitle": "Please ensure the backend server is running on http://localhost:5000",
+    "retry": "Retry",
+    "yieldAi": "yield ai",
+    "npkBalance": "NPK Balance",
+    "nitrogen": "Nitrogen",
+    "phosphorus": "Phosphorus",
+    "potassium": "Potassium",
+    "status": "Status",
+    "fertilizerRecommendation": "Fertilizer Recommendation"
+  },
+  "history": {
+    "title": "History",
+    "noHistory": "No history yet",
+    "viewDetails": "View Details"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "profile": "Profile",
+    "about": "About",
+    "version": "Version 1.0.0",
+    "logout": "Logout"
+  }
+}
